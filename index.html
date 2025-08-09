@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MYSTICS - Brawl Stars</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #000;
+        color: #fff;
+    }
+    header {
+        background-color: #111;
+        padding: 20px;
+        text-align: center;
+        border-bottom: 3px solid #ffdd00;
+    }
+    header h1 {
+        color: #a020f0;
+        font-size: 2.5em;
+        margin: 0;
+    }
+    section {
+        padding: 30px;
+        max-width: 1000px;
+        margin: auto;
+    }
+    .historia {
+        background: linear-gradient(135deg, #111, #2a0a3d);
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px #a020f0;
+    }
+    .jogador {
+        display: flex;
+        align-items: center;
+        background-color: rgba(160, 32, 240, 0.1);
+        border-radius: 10px;
+        margin: 20px 0;
+        padding: 15px;
+        border-left: 5px solid #ffdd00;
+    }
+    .jogador img {
+        max-width: 150px;
+        border-radius: 10px;
+        margin-right: 20px;
+        box-shadow: 0 0 10px #a020f0;
+    }
+    .mensagem-final {
+        font-size: 1.2em;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+        background: rgba(255, 221, 0, 0.1);
+        border-top: 2px solid #ffdd00;
+    }
+    form {
+        background-color: #111;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px #a020f0;
+        max-width: 500px;
+        margin: auto;
+    }
+    form input, form button {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: none;
+        border-radius: 5px;
+        font-size: 1em;
+    }
+    form input {
+        background-color: #222;
+        color: white;
+    }
+    form button {
+        background-color: #a020f0;
+        color: white;
+        cursor: pointer;
+        font-weight: bold;
+    }
+    form button:hover {
+        background-color: #ffdd00;
+        color: #000;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>MYSTICS - Brawl Stars</h1>
+</header>
+
+<section class="historia">
+    <h2>sobre a Equipe</h2>
+    <p>A equipe competitiva da MYSTICS é composta por <strong>Guri</strong>, <strong>LK</strong> e <strong>Leon</strong>, tendo como líder <strong>FLokinho</strong>, que organiza partidas amistosas e treinos para manter o time afiado.</p>
+</section>
+
+<section>
+    <h2>Jogadores</h2>
+    
+    <div class="jogador">
+        <img src="https://th.bing.com/th/id/OIP.UeDKP2AUYaz5hkPgGC7wzgHaEK?w=275&h=180&c=7&r=0&o=5&pid=1.7" alt="Gus">
+        <p><strong>LK</strong> tem seu main sendo o Gus, um ótimo jogador com brawlers da classe tiro preciso e suporte.</p>
+    </div>
+
+    <div class="jogador">
+        <img src="https://th.bing.com/th/id/R.a8f72d8ab373558bd074ae614a0629e9?rik=93eQ9S0G1t8PDA&riu=http%3a%2f%2fpm1.narvii.com%2f7040%2f075752d704e1f6374947a3eb5f0b08bd4bd39128r1-959-831v2_uhq.jpg&ehk=nAELTkbXoatEONFZdhCTQ%2b7W99wTjEudCYz77Sc%2f1YY%3d&risl=&pid=ImgRaw&r=0" alt="Leon">
+        <p>O jogador <strong>Leon</strong> teve inspiração no seu nick a partir do seu main.</p>
+    </div>
+
+    <div class="jogador">
+        <img src="https://th.bing.com/th/id/OIP.JFcnhXT4UcMXtarh1MfN1AHaHa?w=144&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Draco">
+        <p>E por último e não menos importante, temos o <strong>Guri</strong>, um bom jogador que tem seu main o Draco. O Guri prefere brawlers da classe tank.</p>
+    </div>
+</section>
+
+<div class="mensagem-final">
+    <p>Nos da MYSTICS não somos apenas um clube focado em competitivo, somos muito além disso: somos colegas, amigos, somos uma família.</p>
+</div>
+
+<section>
+    <h2>Inscreva-se para entrar no clube</h2>
+    <form action="https://formspree.io/f/SEU-ENDERECO" method="POST">
+        <input type="email" name="email" placeholder="Seu Gmail" required>
+        <input type="text" name="idBrawl" placeholder="Seu ID do Brawl Stars" required>
+        <button type="submit">Enviar inscrição</button>
+    </form>
+</section>
+
+</body>
+</html>
